@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/lightGrey"
+    android:gravity="center"
+    tools:context=".SignIn">
+
+    <ImageView
+        android:id="@+id/whatsApp2"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        app:srcCompat="@drawable/meetme" />
+
+
+    <EditText
+        android:id="@+id/editTextTextEmailAddress2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginLeft="15dp"
+        android:layout_marginTop="15dp"
+        android:layout_marginRight="15dp"
+        android:layout_marginBottom="10dp"
+        android:background="@color/white"
+        android:ems="10"
+        android:hint="Email"
+        android:inputType="textEmailAddress"
+        android:padding="10dp" />
+
+    <EditText
+        android:id="@+id/editTextTextPassword2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:ems="10"
+        android:background="@color/white"
+        android:layout_marginTop="5dp"
+        android:padding="10dp"
+        android:layout_marginRight="15dp"
+        android:layout_marginLeft="15dp"
+        android:hint="Password"
+        android:inputType="textPassword" />
+
+    <TextView
+        android:id="@+id/createAac"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="right"
+
+        android:gravity="right"
+        android:padding="4dp"
+        android:layout_marginRight="15dp"
+        android:layout_marginLeft="15dp"
+        android:text="Create an account"
+        android:textColor="@color/colorPrimary" />
+
+    <Button
+        android:id="@+id/signIn"
+        android:layout_width="150dp"
+        android:layout_height="42dp"
+
+        android:layout_marginTop="10dp"
+
+        android:backgroundTint="@color/black"
+        android:text=" Sign In"
+        android:textColor="@color/white"
+        app:cornerRadius="3dp" />
+    <Button
+        android:id="@+id/signGoogle"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+
+        android:layout_marginTop="24dp"
+
+        android:backgroundTint="@color/black"
+
+        android:drawableLeft="@drawable/goog"
+        android:text=" Sign UP With Google"
+        android:textColor="@color/white"
+        app:cornerRadius="3dp" />
+
+    <Button
+        android:id="@+id/signFacebook"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+
+        android:layout_marginTop="10dp"
+
+        android:backgroundTint="@color/white"
+
+        android:drawableLeft="@drawable/facebook"
+        android:drawablePadding="2dp"
+        android:text=" Sign UP With Facebook"
+        android:textColor="@color/black"
+        app:cornerRadius="3dp" />
+
+
+
+
+</LinearLayout>
